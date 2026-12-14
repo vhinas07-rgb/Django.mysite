@@ -14,9 +14,6 @@ def function():
     posts=Post.objects.filter(status=1)
     return posts
 
-# @register.filter
-# def snippet(value):
-#     return value[:100]+ '...'
 
 @register.filter
 def snippet(value , arg=20):
@@ -35,4 +32,5 @@ def postcategories():
     cat_dict = {}
     for name in categories:  
         cat_dict[name]=posts.filter(category=name).count()
-    return {'cateories':cat_dict}
+    return {'categories':cat_dict}
+

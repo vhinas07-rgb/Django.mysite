@@ -1,3 +1,4 @@
+{% load humanize %}
 {% load static %}
 <div class="single-sidebar-widget popular-post-widget">
     <h4 class="popular-title">Popular Posts</h4>
@@ -10,6 +11,11 @@
             <div class="details">
                 <a href="{% url 'blog:single' pid=post.id %}"><h6>{{ post.title }}</h6></a>
                 <p>{{ post.published_date|date:"d M Y" }}</p>
+                <!-- <p>{{9|apnumber}}</p> -->
+                <!-- <p> {{45000000|intcomma}}</p> -->
+                <!-- <p>{{4000000|intword}}</p> -->
+                <p>{{ post.published_date|naturaltime }}</p>
+
             </div>
         </div>
         {% endfor %}
