@@ -40,8 +40,11 @@ INSTALLED_APPS = [
     'Anasite.apps.AnasiteConfig',
     'blog',
     'django.contrib.humanize',
-    'django_extensions'
+    'django_extensions',
+    'django.contrib.sites',
 ]
+
+SITE_ID = 2
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
