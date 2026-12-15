@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'Anasite.apps.AnasiteConfig',
     'blog',
     'django.contrib.humanize',
+    'django_extensions'
 ]
 
 MIDDLEWARE = [
